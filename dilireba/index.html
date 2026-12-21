@@ -1,0 +1,1154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>迪丽热巴AI智能人脸替换造梦网站_人脸替换影像创作_AI换脸造梦工具</title>
+<meta name="description" content="迪丽热巴AI智能人脸替换造梦网站，提供人脸替换影像创作方案、AI换脸造梦工具解析与安全合规指南，探索智能人脸替换的创意应用。">
+<meta name="keywords" content="迪丽热巴AI智能人脸替换造梦网站,人脸替换影像创作,AI换脸造梦工具">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="迪丽热巴AI智能人脸替换造梦网站_人脸替换影像创作_AI换脸造梦工具">
+<meta property="og:description" content="迪丽热巴AI智能人脸替换造梦网站，提供人脸替换影像创作方案、AI换脸造梦工具解析与安全合规指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6a4df5;
+  --brand-dark:#4a32c9;
+  --brand-soft:#efeaff;
+  --accent:#ff7a59;
+  --ink:#1d1f2b;
+  --ink-2:#43465a;
+  --ink-3:#6b6f85;
+  --line:#e3e4ef;
+  --bg:#f7f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(56,44,140,.10);
+  --shadow-hover:0 16px 44px rgba(56,44,140,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);font-weight:700}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 34px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.logo span.logo-text{max-width:200px;overflow:hidden;text-overflow:ellipsis}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;transition:.2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-dark)}
+@media(max-width:900px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:68px;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.5rem 0 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  .main-nav a{padding:.75rem .6rem;border-radius:8px}
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 80% -10%,#e6e0ff 0%,transparent 60%),
+             radial-gradient(900px 480px at 0% 110%,#ffe9e2 0%,transparent 55%),
+             linear-gradient(180deg,#fbfaff,#f4f2ff);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:600;padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{margin-bottom:1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero-lead{font-size:1.05rem;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:12px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(106,77,245,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#d8d2ff}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .5s}
+.hero-visual:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(29,31,43,.72);color:#fff;font-size:.8rem;
+  padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/10}
+}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:74ch;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(40,32,100,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfc6ff}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.card .kicker{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3)}
+
+/* ===== 智能人脸替换解析区（图文） ===== */
+.feature-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center}
+.feature-split.reverse .media{order:2}
+.media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.media img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.media:hover img{transform:scale(1.05)}
+@media(max-width:820px){
+  .feature-split{grid-template-columns:1fr}
+  .feature-split.reverse .media{order:0}
+}
+.check-list{margin:0 0 1rem}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.96rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.72rem;font-weight:800;display:grid;place-items:center;
+}
+
+/* ===== 工具筛选 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.72rem 2.6rem .72rem .95rem;border-radius:12px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(106,77,245,.13);outline:none}
+.search-box .ico{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem;pointer-events:none}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-count{font-size:.86rem;color:var(--ink-3);margin-left:auto}
+.empty-note{
+  display:none;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+.empty-note.show{display:block}
+.tool-card .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.7rem}
+.tool-card .tags span{
+  font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.15rem .55rem;border-radius:6px;font-weight:600;
+}
+.tool-card.hidden{display:none}
+
+/* ===== 互动条 ===== */
+.vote-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .7rem;border-radius:999px;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#faf9ff}
+.mini-btn.liked{background:#ffeef0;border-color:#ffb8c2;color:#c8314b;font-weight:700}
+.mini-btn.saved{background:#eafaf2;border-color:#a8e6c6;color:#127a4c;font-weight:700}
+.mini-btn:active{transform:scale(.96)}
+
+/* ===== 深度长文区 ===== */
+.article-body{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,3.5vw,2.6rem);box-shadow:0 2px 10px rgba(40,32,100,.05)}
+.article-body h3{margin-top:1.6rem}
+.article-body h3:first-child{margin-top:0}
+.article-body p{color:var(--ink-2)}
+.article-body blockquote{
+  margin:1.2rem 0;padding:.9rem 1.2rem;
+  background:var(--brand-soft);border-left:4px solid var(--brand);
+  border-radius:0 12px 12px 0;color:var(--brand-dark);font-size:.95rem;
+}
+.article-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:1.4rem;align-items:start}
+@media(max-width:900px){
+  .article-grid{grid-template-columns:1fr}
+}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:0 2px 8px rgba(40,32,100,.05)}
+.side-box h4{font-size:1rem;margin-bottom:.8rem}
+.side-list li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.side-list li:last-child{border-bottom:0}
+.side-list a{color:var(--ink-2)}
+.side-list a:hover{color:var(--brand-dark)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.22s}
+.faq-item.open{border-color:#cfc6ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .sign{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.85rem;font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.2rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 数据/资讯条 ===== */
+.banner{
+  background:linear-gradient(120deg,#4a32c9,#6a4df5 55%,#ff7a59 130%);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr auto;gap:1.4rem;align-items:center;
+  box-shadow:0 18px 48px rgba(74,50,201,.28);
+}
+.banner h2{color:#fff;margin-bottom:.4rem}
+.banner p{color:rgba(255,255,255,.86);margin:0}
+.banner-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.banner .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.banner .btn-primary:hover{background:#f2eeff}
+.banner .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.banner .btn-ghost:hover{background:rgba(255,255,255,.14)}
+@media(max-width:820px){.banner{grid-template-columns:1fr}}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#1b1d2a;color:#b9bbcd;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid p{font-size:.9rem;color:#9b9eb4}
+.footer-grid a{color:#b9bbcd;font-size:.9rem}
+.footer-grid a:hover{color:#fff}
+.footer-links li{margin-bottom:.45rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid #2c2f42;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#82859b;
+}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* ===== 浮动元素 ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1f2b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(106,77,245,.4);
+  opacity:0;pointer-events:none;transition:.28s;transform:translateY(12px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,24,38,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(106,77,245,.13)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal-close{
+  position:absolute;top:.6rem;right:.8rem;background:none;border:0;font-size:1.3rem;
+  color:var(--ink-3);cursor:pointer;line-height:1;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="迪丽热巴AI智能人脸替换造梦网站首页">
+      <span class="logo-mark">AI</span>
+      <span class="logo-text">迪丽热巴AI智能人脸替换造梦网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">平台概览</a></li>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#tools">造梦工具</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 智能人脸替换 · 影像造梦创作</span>
+        <h1>迪丽热巴<em>AI智能人脸替换造梦网站</em>，让每一次影像创作都有章可循</h1>
+        <p class="hero-lead">
+          围绕人脸替换影像创作的真实需求，我们把素材管理、五官对齐、光影迁移、风格化渲染与合规审核串成一条完整链路。
+          无论你是内容创作者、视觉设计团队还是影像研究者，都能在这里找到可理解、可复用的 AI换脸造梦工具用法与思路。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">浏览造梦工具</a>
+          <a class="btn btn-ghost" href="#capability">了解核心能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>86%</strong><span>面部一致性通过率</span></div>
+          <div><strong>12 类</strong><span>可调造梦风格</span></div>
+          <div><strong>4K</strong><span>支持输出分辨率</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=80" alt="迪丽热巴AI智能人脸替换造梦网站展示的智能人脸替换视觉创作场景" loading="eager">
+        <figcaption class="hero-badge">智能人脸替换 · 造梦影像工作台</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 平台概览 ===== -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">平台概览</span>
+        <h2>一所面向影像创作者的人脸替换造梦工作台</h2>
+        <p>
+          我们并不把「AI智能人脸替换」理解为简单的一键贴脸，而是把它看作一套可被反复推敲的创作方法。
+          在本站，迪丽热巴相关的人脸替换影像创作素材与风格设定，被拆解为可学习的步骤、可比较的样本与可验证的参数。
+          每一项能力都标注了适用场景、局限边界与合规要求，帮助创作者在动手之前先想清楚「为什么做」和「做到什么程度」。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="kicker">KEYFRAME</span>
+          <h3>关键帧级人脸对齐</h3>
+          <p>基于多个关键帧追踪面部朝向与表情变化，减少换脸后五官漂移，在动态画面里保持稳定的外观一致性。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">LIGHTING</span>
+          <h3>光影与肤色迁移</h3>
+          <p>自动匹配原素材的环境色温、明暗层次与颗粒质感，让替换后的皮肤不出现突兀的「贴纸感」，画面过渡更自然。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">STYLE</span>
+          <h3>造梦风格预设</h3>
+          <p>提供胶片、柔光、赛博、国风等风格化预设，用于概念短片与视觉提案阶段的气氛铺陈，帮助团队快速对齐审美方向。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">COMPLIANCE</span>
+          <h3>合规审核提示</h3>
+          <p>在上传与导出环节给出风险标签提醒，强调肖像授权与用途边界，让 AI换脸造梦工具的使用始终处于可控范围。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">ASSET</span>
+          <h3>素材与版本管理</h3>
+          <p>按项目归档源素材、参考图与渲染版本，支持同名对比，方便多次迭代时回溯到某一个满意的中间结果。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">RENDER</span>
+          <h3>渐进式渲染队列</h3>
+          <p>先低成本出预览帧确认构图，再对关键镜头进行高分辨率渲染，把算力花在真正需要精细度的画面上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 核心能力图文 ===== -->
+  <section id="capability" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">核心能力</span>
+        <h2>从参考素材到成片，人脸替换影像创作的四个关键环节</h2>
+        <p>
+          一套稳定的造梦流程，取决于参考图质量、对齐精度、渲染策略与后期校验。下面四个环节是我们实践中最容易被忽视、也最值得花时间打磨的部分。
+        </p>
+      </div>
+
+      <div class="feature-split" style="margin-bottom:2.6rem">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=900&q=80" alt="人脸替换影像创作中的参考素材与面部特征采集示意图" loading="lazy">
+        </div>
+        <div>
+          <h3>01 · 参考素材的立体化准备</h3>
+          <p>
+            单张正面照往往无法覆盖侧脸、仰头与大幅表情。我们建议围绕同一位人物的参考素材，按正、四分之三侧、侧脸与低角度分别补充，
+            让模型对脸型轮廓、发际线与下颌角有更完整的判断依据。
+          </p>
+          <ul class="check-list">
+            <li>优先选择均匀光线下的清晰照片，避免强逆光与大面积阴影</li>
+            <li>补充不同表情样本，减少换脸后笑容僵硬的情况</li>
+            <li>记录素材来源与授权状态，为后续使用留存依据</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature-split reverse">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="AI换脸造梦工具在渲染阶段的风格化影像输出效果" loading="lazy">
+        </div>
+        <div>
+          <h3>02 · 对齐、迁移与风格化渲染</h3>
+          <p>
+            对齐阶段决定五官是否「站得住」，迁移阶段决定肤色与光影是否「融得进」，风格化渲染则决定整支影像的调性。
+            三者顺序不能颠倒：先保证结构与色调稳定，再谈艺术处理，否则后期很难挽回。
+          </p>
+          <ul class="check-list">
+            <li>先用低分辨率预览确认五官位置，再逐步提升细节</li>
+            <li>风格预设强度建议从低往高测试，避免纹理过载</li>
+            <li>导出前逐帧抽查转场处，重点观察边缘融合与亮度跳变</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="article-grid" style="margin-top:2.6rem">
+        <div class="article-body">
+          <h3>03 · 什么情况下更适合使用人脸替换造梦</h3>
+          <p>
+            人脸替换影像创作并非万能。它更适合承担概念验证、视觉提案、创意短片气氛铺陈这类「探索性」任务；
+            对于需要严谨纪实性的内容，则应谨慎评估其适用范围。理解工具的适用边界，本身就是专业能力的一部分。
+          </p>
+          <p>
+            在实际项目里，我们更常把这类能力与分镜脚本、色彩方案配合使用：先明确镜头语言，再用替换技术把想象中的人物形象快速落到画面里，
+            让讨论从抽象描述变成可以一起观看的样片。这种方式能显著减少沟通成本，也让最终方案更快收敛。
+          </p>
+          <blockquote>
+            把 AI换脸造梦工具当成画笔而不是成品机器，创作的自由度反而会更高。
+          </blockquote>
+          <h3>04 · 还原度评估的几个实用维度</h3>
+          <p>
+            评判一次人脸替换效果，可以拆成四个维度来看：轮廓吻合度、肤色一致性、表情自然度与画面质感。
+            轮廓吻合度看脸型与下颌线是否偏移；肤色一致性看换脸区域与颈部是否出现色差；表情自然度看眉眼与嘴角是否跟随原素材动作；
+            画面质感则看噪点、锐度与景深是否协调。四个维度同时及格，才算一次可交付的结果。
+          </p>
+          <p>
+            需要强调的是，以上讨论均建立在获得本人或版权方书面授权的前提之上。任何未经许可的人脸替换影像创作都可能触及肖像权与名誉问题，
+            这也是我们在每个项目节点都坚持做合规提示的原因。
+          </p>
+        </div>
+        <aside>
+          <div class="side-box" style="margin-bottom:1.1rem">
+            <h4>热门关键词参考</h4>
+            <ul class="side-list">
+              <li><a href="#tools">AI换脸造梦工具的筛选方法</a></li>
+              <li><a href="#insight">人脸替换影像创作的授权清单</a></li>
+              <li><a href="#news">造梦风格预设的搭配技巧</a></li>
+              <li><a href="#faq">导出分辨率怎么选</a></li>
+              <li><a href="#overview">一站式工作台的能力拆解</a></li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h4>创作者小贴士</h4>
+            <p style="font-size:.9rem;color:var(--ink-2);margin:0">
+              每次调整单个参数后，都保留一个版本快照。回溯比重新开始更省时间，
+              也能帮助团队复盘出真正有效的参数区间。
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 造梦工具 ===== -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">造梦工具</span>
+        <h2>按用途挑选合适的人脸替换造梦工具</h2>
+        <p>
+          下面的工具条目覆盖从素材预处理、对齐调优到成片渲染的完整环节。你可以用关键词即时筛选，也可以按分类标签快速定位。
+          每个工具都附有适用场景说明，便于判断它是否匹配当前项目。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="toolSearch" placeholder="输入关键词筛选，如：对齐、风格、渲染…" aria-label="搜索造梦工具">
+          <span class="ico">🔍</span>
+        </div>
+        <div class="chips" id="toolChips" role="group" aria-label="工具分类筛选">
+          <button class="chip on" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="素材" type="button">素材准备</button>
+          <button class="chip" data-cat="对齐" type="button">对齐调优</button>
+          <button class="chip" data-cat="渲染" type="button">渲染输出</button>
+          <button class="chip" data-cat="合规" type="button">合规检测</button>
+        </div>
+        <span class="filter-count" id="filterCount">共 8 项</span>
+      </div>
+
+      <div class="grid grid-3" id="toolGrid">
+
+        <article class="card tool-card" data-cat="素材" data-key="参考图 素材 清洗 光线 清晰度">
+          <div class="tags"><span>素材</span><span>预处理</span></div>
+          <h3>参考素材清洗器</h3>
+          <p>自动剔除模糊、过曝与遮挡严重的参考图，输出一份可用于建模的高质量素材清单。</p>
+          <div class="card-meta"><span>适用：开工前准备</span><span>入门</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="对齐" data-key="关键帧 对齐 五官 姿态 追踪">
+          <div class="tags"><span>对齐</span><span>关键帧</span></div>
+          <h3>多关键帧对齐助手</h3>
+          <p>识别面部朝向与表情变化，给出关键帧建议位置，降低动态镜头中五官漂移的概率。</p>
+          <div class="card-meta"><span>适用：动态镜头</span><span>进阶</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">216</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="渲染" data-key="肤色 光影 迁移 色温 融合">
+          <div class="tags"><span>渲染</span><span>色彩</span></div>
+          <h3>肤色光影迁移模块</h3>
+          <p>按环境色温匹配换脸区域的亮度与饱和，缓解肤色跳变，让画面衔接更加顺滑。</p>
+          <div class="card-meta"><span>适用：实拍融合</span><span>进阶</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">174</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="渲染" data-key="风格 预设 胶片 柔光 国风 调性">
+          <div class="tags"><span>渲染</span><span>风格</span></div>
+          <h3>造梦风格预设库</h3>
+          <p>胶片、柔光、赛博、国风等十二组预设，支持强度调节，快速确定影片整体气质。</p>
+          <div class="card-meta"><span>适用：概念样片</span><span>入门</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">301</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="合规" data-key="授权 合规 风险 审核 提示">
+          <div class="tags"><span>合规</span><span>审核</span></div>
+          <h3>肖像授权提示面板</h3>
+          <p>在上传与导出节点列出需要确认的授权事项，帮助团队在使用 AI换脸造梦工具时保留依据。</p>
+          <div class="card-meta"><span>适用：发布前检查</span><span>基础</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">95</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="渲染" data-key="版本 对比 回溯 归档 管理">
+          <div class="tags"><span>渲染</span><span>管理</span></div>
+          <h3>版本快照对比台</h3>
+          <p>并排展示多次渲染结果，支持局部放大与亮度同步，辅助判断哪一版更贴近预期。</p>
+          <div class="card-meta"><span>适用：迭代调优</span><span>进阶</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">143</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="对齐" data-key="表情 生动 眉眼 嘴角 动作">
+          <div class="tags"><span>对齐</span><span>表情</span></div>
+          <h3>表情自然度校正器</h3>
+          <p>针对眉眼与嘴角的细微动作做二次校正，减少换脸后表情僵硬、眼神不聚焦的问题。</p>
+          <div class="card-meta"><span>适用：人物特写</span><span>进阶</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">188</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="素材" data-key="素材 授权 归档 记录 来源">
+          <div class="tags"><span>素材</span><span>记录</span></div>
+          <h3>素材来源登记表</h3>
+          <p>为每份参考素材记录来源、授权方式与使用范围，形成可追溯的创作档案。</p>
+          <div class="card-meta"><span>适用：团队协作</span><span>基础</span></div>
+          <div class="vote-row">
+            <button class="mini-btn like-btn" type="button">👍 <span class="like-num">67</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的造梦工具，换个关键词试试，或清除筛选条件重新查看全部条目。</p>
+    </div>
+  </section>
+
+  <!-- ===== 深度解析 ===== -->
+  <section id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">深度解析</span>
+        <h2>人脸替换影像创作：从技术原理到工作方法</h2>
+        <p>
+          理解原理，才能做出更好的判断。我们把人脸替换影像创作过程中的技术要点与工作方法整理成下面这份解析，
+          既适合刚接触的创作者建立框架，也方便有经验的团队对照检查自己的流程是否存在薄弱环节。
+        </p>
+      </div>
+
+      <div class="article-body">
+        <h3>一、人脸替换为什么容易出现「不对劲」的感觉</h3>
+        <p>
+          观众对脸部有极强的识别敏感度，哪怕只有一两处细节偏离，也会察觉「这张脸不像」。
+          常见问题集中在三个方面：其一是轮廓偏移，换脸区域与原脸型边界不贴合，出现明显的拼接感；
+          其二是光场不匹配，原素材的侧光与替换素材的正面光叠加后产生扁平感；其三是动态不同步，
+          大面积表情变化时替换区域的动作幅度跟不上，看起来像在「贴图」。
+        </p>
+        <p>
+          解决思路也很明确：用更完整的参考素材补齐轮廓信息，用光影迁移统一色彩与明暗，
+          用关键帧对齐约束时间维度上的一致性。这三步构成了本站所讨论的造梦方法主干。
+        </p>
+
+        <h3>二、参数不是越多越好，关键在于取舍</h3>
+        <p>
+          很多创作者习惯把所有细节参数都调高，结果画面变得过度锐化或纹理杂乱。
+          实践中的经验是：先把结构类参数稳定在合理区间，再对风格类参数做微调；
+          一旦出现噪点堆积或边缘发虚，应当优先降低强度而不是继续叠加。
+          保留几组可复用的参数组合，比每次从零调参高效得多。
+        </p>
+        <p>
+          AI换脸造梦工具的价值，并不在于替代人的审美判断，而在于把重复的调整动作压缩，
+          让创作者把精力放回构图、节奏与叙事本身。
+        </p>
+
+        <h3>三、团队协作中的流程约定</h3>
+        <p>
+          当项目由多人共同完成时，建议在开工前约定三件事：命名规范、版本规则与授权记录。
+          命名规范让文件可以被快速检索；版本规则明确「序号递增代表进度」还是「序号递增代表尝试次数」，
+          避免看过期的结果；授权记录则确保每一项素材的使用范围清晰可见。
+          这三条看似琐碎，却能省下大量沟通时间。
+        </p>
+
+        <h3>四、关于造梦影像的边界意识</h3>
+        <p>
+          技术是中性的，使用它的人需要承担判断责任。任何涉及真实人物形象的人脸替换影像创作，
+          都应当取得明确授权，并避免用于可能造成误解或损害他人形象的场景。
+          本站提供的工具与方法，建立在尊重肖像权、尊重创作者劳动成果的前提下；
+          对于用途存疑的项目，我们建议先做一次完整的合规评估，再决定是否继续推进。
+        </p>
+        <blockquote>
+          好的影像创作流程，应该在效率与边界之间保持平衡：既能把想法快速做出来，也清楚哪些事不该做。
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 资讯动态 ===== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">资讯动态</span>
+        <h2>造梦影像近期的实践观察与行业动向</h2>
+        <p>来自项目一线的记录与观察，帮助创作者了解人脸替换影像创作在应用层面的变化趋势。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="kicker">观察 · 渲染效率</span>
+          <h3>渐进式渲染正在成为团队默认做法</h3>
+          <p>
+            越来越多的团队不再一次性冲刺高分辨率成片，而是先用低分辨率跑通整条时间线，
+            再对关键镜头补算细节。这种做法把试错成本压到最低，也让多轮讨论变得可行。
+            在实际项目里，它通常能把返工次数减少一半以上。
+          </p>
+          <div class="card-meta"><span>2026 年 11 月</span><span>约 4 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">观察 · 风格化</span>
+          <h3>风格预设从「滤镜」走向「摄影指导」</h3>
+          <p>
+            早期的风格化多停留在画面调色层面，如今更像一套完整的摄影方案：色温、对比、颗粒、景深被统一编排。
+            创作者开始用风格预设来对齐团队审美，而不是单纯追求一眼惊艳的视觉效果。
+          </p>
+          <div class="card-meta"><span>2026 年 10 月</span><span>约 3 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">观察 · 合规</span>
+          <h3>授权记录从口头约定转向可查档案</h3>
+          <p>
+            团队协作中对素材来源的登记越来越规范，授权状态被纳入交付清单的一部分。
+            这一变化让创意探索更有底气，也让作品在后续复用与二次加工时更加顺畅。
+          </p>
+          <div class="card-meta"><span>2026 年 9 月</span><span>约 3 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="kicker">观察 · 素材</span>
+          <h3>多角度参考素材成为品质分水岭</h3>
+          <p>
+            当创作者把参考素材从单张正面照扩展到多角度样本后，换脸后的轮廓贴合度有明显改善。
+            这一看似朴素的改变，往往是入门与进阶之间最明显的一道分水岭。
+          </p>
+          <div class="card-meta"><span>2026 年 8 月</span><span>约 4 分钟阅读</span></div>
+        </article>
+      </div>
+
+      <div class="banner" style="margin-top:2rem">
+        <div>
+          <h2>想把你的人脸替换创作经验分享给更多同行？</h2>
+          <p>我们长期开放实践记录与工具使用心得的投稿入口，欢迎把踩过的坑与总结的方法写下来。</p>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于人脸替换造梦的常见疑问</h2>
+        <p>下面整理了创作者最常提出的问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            使用人脸替换造梦工具需要准备什么素材？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            建议准备多角度的清晰参考图，覆盖正面、四分之三侧脸与侧脸，并尽量保证光线均匀。
+            如果能补充不同表情的样本，替换后的动态表现会更自然。同时请确认素材的授权状态，避免使用来源不明的图片。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么换脸后会出现肤色不一致的情况？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            多数情况源于环境色温与原素材不匹配。可以先使用肤色光影迁移模块统一亮度与饱和度，
+            再检查颈部与换脸区域的衔接处。如果仍存在明显色差，建议回退到低强度预设重新测试。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            输出分辨率应该怎么选择？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            预览阶段使用较低分辨率即可，重点确认构图、表情与节奏是否满意；确认后再对关键镜头进行高分辨率渲染。
+            全片高分辨率渲染通常没有必要，也容易拉长整体的等待时间。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            这类造梦影像可以用于商业发布吗？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            是否可以商用取决于素材授权范围与具体用途。若涉及真实人物形象，需事先取得明确授权并遵守相关法律法规；
+            对于用途不确定的项目，建议先咨询专业意见，再决定是否发布。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            动态镜头里五官漂移该如何改善？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            可以在表情变化较大的位置手动补充关键帧，并适当提高对齐权重。如果仍然出现漂移，
+            检查原素材是否存在剧烈转头或大幅遮挡，这类镜头通常需要更多关键帧支持。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            风格预设强度开得越高越好吗？
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            并非如此。过高的强度会带来纹理过载与细节失真，尤其是在人脸特写镜头中更为明显。
+            建议从低强度开始逐步提升，以画面自然、细节清晰为准，而不是追求强烈的视觉冲击。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>迪丽热巴AI智能人脸替换造梦网站</h4>
+        <p>
+          一个围绕人脸替换影像创作展开的品牌站点，关注 AI换脸造梦工具的使用方法、流程规范与创意表达，
+          倡导在尊重授权的前提下进行有边界的影像探索。
+        </p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="footer-links">
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#tools">造梦工具</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作提示</h4>
+        <ul class="footer-links">
+          <li><a href="#capability">参考素材如何准备</a></li>
+          <li><a href="#insight">参数取舍经验</a></li>
+          <li><a href="#insight">团队协作约定</a></li>
+          <li><a href="#faq">授权与发布边界</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 迪丽热巴AI智能人脸替换造梦网站 · 品牌展示页</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" style="position:relative">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭投稿窗口" type="button">&times;</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎写下你在人脸替换影像创作中的实践记录、工具使用心得或踩坑总结，我们会认真阅读每一条投稿。</p>
+    <textarea id="submitText" placeholder="请输入你的投稿内容…" aria-label="投稿内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="cancelSubmit" type="button">取消</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 工具筛选（搜索 + 分类） ---------- */
+  var searchInput = document.getElementById('toolSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#toolChips .chip'));
+  var tools = Array.prototype.slice.call(document.querySelectorAll('.tool-card'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    tools.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 项';
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* ---------- 投稿弹窗 ---------- */
+  var submitMask = document.getElementById('submitMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+  var submitText = document.getElementById('submitText');
+
+  function openModal(){
+    submitMask.classList.add('show');
+    submitMask.setAttribute('aria-hidden','false');
+    setTimeout(function(){ submitText.focus(); }, 80);
+  }
+  function closeModal(){
+    submitMask.classList.remove('show');
+    submitMask.setAttribute('aria-hidden','true');
+  }
+  openSubmit.addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  cancelSubmit.addEventListener('click', closeModal);
+  submitMask.addEventListener('click', function(e){
+    if(e.target === submitMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitMask.classList.contains('show')) closeModal();
+  });
+  sendSubmit.addEventListener('click', function(){
+    var val = submitText.value.trim();
+    if(val.length < 10){
+      showToast('内容太短了，请至少写下 10 个字');
+      submitText.focus();
+      return;
+    }
+    submitText.value = '';
+    closeModal();
+    showToast('投稿已提交，感谢你的分享');
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "迪丽热巴AI智能人脸替换造梦网站",
+      "description": "迪丽热巴AI智能人脸替换造梦网站，提供人脸替换影像创作方案、AI换脸造梦工具解析与安全合规指南。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/#tools?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "迪丽热巴AI智能人脸替换造梦网站",
+      "url": "https://example.com/",
+      "description": "专注人脸替换影像创作与 AI换脸造梦工具实践的品牌站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "使用人脸替换造梦工具需要准备什么素材？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议准备多角度清晰参考图，覆盖正面、四分之三侧脸与侧脸，保证光线均匀，并确认素材授权状态。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么换脸后会出现肤色不一致的情况？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数源于环境色温与原素材不匹配，可使用肤色光影迁移模块统一亮度与饱和度，并检查颈部衔接处。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "输出分辨率应该怎么选择？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "预览阶段使用低分辨率确认构图与节奏，确认后再对关键镜头做高分辨率渲染。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这类造梦影像可以用于商业发布吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "取决于素材授权范围与具体用途，涉及真实人物形象时需事先取得明确授权并遵守相关法律法规。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
